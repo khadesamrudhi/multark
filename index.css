@@ -1457,6 +1457,7 @@ body {
     margin-bottom: 20px;
     color: var(--primary-color);
     font-weight: 700;
+    
 }
 
 .footer-col p, .footer-col a {
@@ -1505,10 +1506,13 @@ body {
 .social-links {
     display: flex;
     gap: 15px;
+    
 }
 
 .social-icon {
     width: 40px;
+    text-align: center;
+    padding: 10px 8px;
     height: 40px;
     background: rgba(90, 107, 197, 0.12);
     border: 1px solid var(--accent-color);
@@ -1518,6 +1522,7 @@ body {
     justify-content: center;
     font-weight: 700;
     transition: all 0.3s ease;
+   
 }
 
 .social-icon:hover {
